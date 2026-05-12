@@ -12,6 +12,6 @@
   "license": "MIT",
   "devDependencies": {
     "graphql": "^14.5.8",
-    "graphql-tools": "^4.0.6"
+    "graphql-tools": "^9.0.28"
   }
 }
